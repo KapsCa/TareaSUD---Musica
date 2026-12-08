@@ -1,7 +1,11 @@
 {
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "release-type": "simple",
-  "tag-separator": "/",
   "include-v-in-tag": true,
-  "changelog-path": "CHANGELOG.md",
-  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json"
+  "packages": {
+    ".": {
+      "package-name": "TareaSUD---Musica",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
 }
